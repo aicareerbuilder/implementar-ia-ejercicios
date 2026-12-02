@@ -1,0 +1,71 @@
+# Revisa que la descripción del PR tenga sus tres secciones con texto propio.
+# Este archivo está protegido: no lo cambies.
+name: Descripción del PR
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+
+permissions: {}
+
+jobs:
+  descripcion:
+    name: Descripción del PR
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Revisar las tres secciones
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}
+        shell: python3 {0}
+        run: |
+          import os
+          import re
+          import sys
+          import unicodedata
+
+          # Las secciones de .github/pull_request_template.md con su texto de ayuda.
+          # La ayuda va dentro de <!-- -->; si alguien quita esos signos, tampoco cuenta.
+          SECTIONS = {
+              "Qué cambió": "En una o dos líneas: qué cambiaste y en qué archivo. Escribe debajo de este comentario, no dentro.",
+              "Por qué": "Qué problema resuelve tu cambio. Si aplica, cita la regla de la política, por ejemplo «regla 1».",
+              "Cómo lo probé": "Qué comando corriste y qué viste, o qué dice el check de GitHub Actions.",
+          }
+
+
+          def normalize(text):
+              text = unicodedata.normalize("NFKD", text)
+              text = "".join(ch for ch in text if not unicodedata.combining(ch))
+              return " ".join(text.lower().replace(":", " ").split())
+
+
+          body = os.environ.get("PR_BODY", "").replace("\r\n", "\n")
+          body = re.sub(r"<!--.*?(?:-->|\Z)", "", body, flags=re.S)
+
+          # Agrupa las líneas bajo cada título de nivel 1 o 2; los de nivel 3 son parte del texto.
+          sections = {}
+          current = None
+          for line in body.split("\n"):
+              heading = re.match(r"^ {0,3}#{1,2}(?!#)\s*(.*?)[\s#]*$", line)
+              if heading:
+                  current = normalize(heading.group(1))
+                  sections.setdefault(current, [])
+              elif current is not None:
+                  sections[current].append(line)
+
+          problems = []
+          for title, help_text in SECTIONS.items():
+              lines = sections.get(normalize(title))
+              if lines is None:
+                  problems.append(f"Falta la sección «## {title}». Cópiala de la plantilla del PR y escribe debajo, con tus palabras.")
+                  continue
+              own_text = normalize("\n".join(lines)).replace(normalize(help_text), "")
+              if not re.search(r"\w", own_text):
+                  problems.append(f"La sección «## {title}» no tiene texto tuyo. Escribe debajo del título, fuera de <!-- -->.")
+
+          if problems:
+              for problem in problems:
+                  print(f"::error title=Descripción del PR::{problem}")
+              print("Edita la descripción del PR en GitHub y guárdala: esta revisión vuelve a correr sola.")
+              sys.exit(1)
+          print("La descripción tiene sus tres secciones con texto tuyo.")

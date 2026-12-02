@@ -1,0 +1,174 @@
+# Pruebas de los ejercicios. Este archivo está protegido: no lo cambies.
+# Corre en cada push. Primero revisa la plantilla y detecta qué ejercicios cambiaron
+# frente a main; después corre solo las pruebas de esos ejercicios. En main no cambió
+# nada, así que todos los ejercicios quedan omitidos.
+name: Pruebas
+
+on:
+  push:
+    branches: ["**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Un grupo por evento y por rama: una ejecución manual no cancela la del push, que es
+# la que cuenta para la revisión del PR.
+concurrency:
+  group: pruebas-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+  PIP_DISABLE_PIP_VERSION_CHECK: "1"
+
+jobs:
+  cambios:
+    name: Revisión de la plantilla
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      e01: ${{ steps.detectar.outputs.e01 }}
+      e02: ${{ steps.detectar.outputs.e02 }}
+      e03: ${{ steps.detectar.outputs.e03 }}
+      e06: ${{ steps.detectar.outputs.e06 }}
+      e07: ${{ steps.detectar.outputs.e07 }}
+      e08: ${{ steps.detectar.outputs.e08 }}
+    steps:
+      - name: Traer el repositorio
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Preparar Python 3.13
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Revisar los archivos protegidos
+        run: python scripts/verificar_plantilla.py
+      - name: Buscar llaves
+        if: ${{ !cancelled() }}
+        run: python scripts/buscar_llaves.py
+      - name: Detectar qué ejercicios cambiaron
+        id: detectar
+        run: python scripts/detectar_cambios.py
+
+  e01:
+    name: "E01 · Tu primer PR"
+    needs: cambios
+    if: needs.cambios.outputs.e01 == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Traer el repositorio
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Preparar Python 3.13
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Instalar dependencias
+        run: pip install --no-cache-dir -r requirements.txt
+      - name: Correr las pruebas de E01
+        run: python -m pytest -c pytest.ini ejercicios/e01-tu-primer-pr/pruebas
+
+  e02:
+    name: "E02 · Casos de referencia"
+    needs: cambios
+    if: needs.cambios.outputs.e02 == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Traer el repositorio
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Preparar Python 3.13
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Instalar dependencias
+        run: pip install --no-cache-dir -r requirements.txt
+      - name: Correr las pruebas de E02
+        run: python -m pytest -c pytest.ini ejercicios/e02-casos-de-referencia/pruebas
+
+  e03:
+    name: "E03 · Instrucciones y salida"
+    needs: cambios
+    if: needs.cambios.outputs.e03 == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Traer el repositorio
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Preparar Python 3.13
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Instalar dependencias
+        run: pip install --no-cache-dir -r requirements.txt
+      - name: Correr las pruebas de E03
+        run: python -m pytest -c pytest.ini ejercicios/e03-instrucciones-y-salida/pruebas
+
+  e06:
+    name: "E06 · Proceso y línea base"
+    needs: cambios
+    if: needs.cambios.outputs.e06 == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Traer el repositorio
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Preparar Python 3.13
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Instalar dependencias
+        run: pip install --no-cache-dir -r requirements.txt
+      - name: Correr las pruebas de E06
+        run: python -m pytest -c pytest.ini ejercicios/e06-proceso-y-linea-base/pruebas
+
+  e07:
+    name: "E07 · Regla, modelo o persona"
+    needs: cambios
+    if: needs.cambios.outputs.e07 == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Traer el repositorio
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Preparar Python 3.13
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Instalar dependencias
+        run: pip install --no-cache-dir -r requirements.txt
+      - name: Correr las pruebas de E07
+        run: python -m pytest -c pytest.ini ejercicios/e07-regla-modelo-o-persona/pruebas
+
+  e08:
+    name: "E08 · Caso de uso"
+    needs: cambios
+    if: needs.cambios.outputs.e08 == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Traer el repositorio
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Preparar Python 3.13
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Instalar dependencias
+        run: pip install --no-cache-dir -r requirements.txt
+      - name: Correr las pruebas de E08
+        run: python -m pytest -c pytest.ini ejercicios/e08-caso-de-uso/pruebas

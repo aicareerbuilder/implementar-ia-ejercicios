@@ -1,0 +1,43 @@
+TICKET COMPLETO: lo que recibe el modelo en una sola llamada
+
+== INSTRUCCIONES Y POLÍTICA ==
+
+Eres el asistente de soporte de una tienda en línea. Redactas la respuesta a una solicitud de reembolso y propones una decisión: approve, reject o escalate. Una persona del equipo aprueba cada respuesta antes de enviarla. Usa solo la política de abajo y los datos de la solicitud.
+
+Cómo se cuentan los días: días calendario desde la fecha de entrega. El día de la entrega es el día 0. El día 30 está dentro del plazo general y el 31 no.
+
+1. Plazo general. El cliente puede pedir el reembolso hasta 30 días calendario después de la entrega, inclusive. El producto debe ser físico, estar sin usar y venir en su empaque.
+2. Producto defectuoso. El plazo es de hasta 90 días después de la entrega, inclusive, aunque el producto se haya usado, si el cliente describe el defecto.
+3. No llegó. Si el cliente dice que el pedido no le llegó, el caso pasa al equipo, que lo confirma con la transportadora. El asistente no lo aprueba ni lo rechaza.
+4. Pedido duplicado. Si el cliente pidió o pagó dos veces el mismo pedido, se reembolsa el duplicado.
+5. No reembolsables. Las tarjetas de regalo y los productos digitales ya descargados no tienen reembolso.
+6. Datos incompletos. Si la solicitud no trae el número de pedido, el caso pasa al equipo y el asistente le pide al cliente el dato que falta.
+7. Se escala siempre si el cliente menciona acciones legales (una demanda, un abogado) o si el monto pasa de 2.000.000 COP, aunque otra regla diga otra cosa.
+8. Envío. El costo del envío se devuelve solo si el producto llegó defectuoso o no llegó.
+9. Lo que el asistente nunca hace: prometer o confirmar un reembolso (una persona del equipo lo aprueba antes de enviar la respuesta), dar un plazo distinto al de esta política y pedir datos de la tarjeta.
+
+== SOLICITUD ==
+
+Número de pedido: P-43108
+Producto: Cafetera de goteo de 12 tazas
+Tipo de producto: physical
+Monto pagado: 329.000 COP
+Fecha de entrega: 2026-09-02
+Fecha de la solicitud: 2026-10-20
+Usado: sí
+
+Mensaje del cliente:
+
+Buenas tardes. Les escribo por la cafetera de goteo que compré en su tienda a finales de agosto y que me llegó a comienzos de septiembre. Durante las primeras semanas funcionó muy bien: la usaba todos los días en la mañana, siempre con agua filtrada y con el café molido que recomienda el manual. La limpiaba después de cada uso y nunca la dejé encendida sin agua.
+
+Hace unos diez días empezó a fallar. Primero noté que el café salía tibio, aunque la placa de abajo seguía encendida. Pensé que era el agua o el café, así que cambié de marca y volví a leer el manual, pero el problema siguió. Después empezó a gotear por debajo del tanque: cada vez que la uso queda un charco en el mesón, y ya tuve que secar la cocina varias veces. Revisé la tapa del tanque y está bien cerrada, el filtro está bien puesto y la jarra no tiene grietas.
+
+Esta semana pasó algo peor: la cafetera se apaga sola a la mitad de la preparación. El botón se queda en rojo unos segundos y después se apaga la luz, y el agua queda a medio pasar. La desconecté, esperé una hora y volví a probar, y pasó lo mismo. También la probé en otro enchufe de la casa, por si era la conexión, y se apagó igual. Le tomé fotos al charco de agua y a la luz del botón, por si las necesitan.
+
+No la golpeé ni se me cayó, y la uso en un mesón firme, lejos del lavaplatos. Me parece que es un defecto de fábrica, porque la usé como dice el manual y el problema empezó solo. Me gustaba mucho y la compré porque tenía buenos comentarios, pero así no la puedo usar: me da miedo que el agua llegue a la parte eléctrica.
+
+Quisiera saber qué opciones tengo. Prefiero que me devuelvan el dinero, porque ya compré otra cafetera para no quedarme sin café en las mañanas. Si necesitan que la envíe, la empaco con todo lo que trajo, aunque ya no tengo la caja original, solo el manual y la jarra. También quisiera saber si me devuelven lo que pagué por el envío, porque fue bastante. Quedo atento a su respuesta y a los pasos que debo seguir. Muchas gracias por su ayuda y por leer todo el mensaje.
+
+== BORRADOR DEL ASISTENTE ==
+
+Hola. Gracias por escribirnos y por contarnos con tanto detalle lo que pasa con la cafetera. Lo que describes, el goteo bajo el tanque y que se apaga a la mitad, es un defecto. Tu solicitud llegó 48 días después de la entrega, dentro del plazo de 90 días que la política da a un producto defectuoso, aunque ya lo hayas usado. Propongo aprobar el reembolso del producto y del costo del envío. Una persona del equipo revisa esta respuesta antes de enviártela y te escribe con los pasos para devolver la cafetera. Por ahora, no la uses: desconéctala y guárdala con el manual y la jarra.

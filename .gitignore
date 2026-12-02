@@ -1,0 +1,23 @@
+# Llaves y secretos: nunca se suben
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+# Llaves SSH privadas. Las públicas (.pub) sí se pueden versionar.
+id_rsa
+id_ecdsa
+id_ed25519
+
+# Python
+__pycache__/
+.venv/
+venv/
+.pytest_cache/
+
+# Sistema y editores
+.DS_Store
+.idea/
+.vscode/

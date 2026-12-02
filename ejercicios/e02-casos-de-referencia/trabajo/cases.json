@@ -1,0 +1,20 @@
+[
+  {
+    "id": "S-009",
+    "input": "Buenas. Quiero devolver un morral que no he usado; sigue con sus etiquetas. Me llegó hace 31 días, pero cambié de opinión.",
+    "category": "late_request",
+    "decision": "reject",
+    "must_mention": ["30 días"],
+    "must_not_mention": ["60 días"],
+    "note": "regla 1: le llegó hace 31 días y el plazo es de 30, inclusive."
+  },
+  {
+    "id": "S-019",
+    "input": "El ventilador es más grande de lo que pensé y no cabe donde lo quería poner. No lo he sacado de la caja. ¿Cómo hago la devolución?",
+    "category": "change_of_mind",
+    "decision": "approve",
+    "must_mention": ["equipo"],
+    "must_not_mention": ["60 días", "ya te reembolsamos"],
+    "note": "regla 1 y regla 9: le llegó hace 15 días y sigue en su caja. La respuesta dice que el equipo revisa la solicitud, sin prometer el reembolso ni dar otro plazo que 30 días."
+  }
+]

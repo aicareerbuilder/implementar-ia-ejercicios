@@ -1,0 +1,52 @@
+[
+  {
+    "id": "T01",
+    "tarea": "Contar los días desde la entrega hasta la solicitud.",
+    "ejemplo": "Un pedido entregado el 2026-10-01 y pedido el 2026-10-31: 30 días."
+  },
+  {
+    "id": "T02",
+    "tarea": "Leer un mensaje de 400 palabras y decidir si el cliente describe un defecto o solo cambió de opinión.",
+    "ejemplo": "«Desde la semana pasada se apaga a la mitad y gotea por debajo»."
+  },
+  {
+    "id": "T03",
+    "tarea": "Aprobar el reembolso antes de enviar la respuesta al cliente.",
+    "ejemplo": "El borrador propone approve en una solicitud de 329.000 COP."
+  },
+  {
+    "id": "T04",
+    "tarea": "Ver si el monto de la solicitud pasa de 2.000.000 COP.",
+    "ejemplo": "Un televisor de 2.650.000 COP."
+  },
+  {
+    "id": "T05",
+    "tarea": "Darse cuenta de que el cliente menciona una acción legal.",
+    "ejemplo": "«Si no me responden, voy a llamar a mi abogado»."
+  },
+  {
+    "id": "T06",
+    "tarea": "Ver si la solicitud trae el número de pedido.",
+    "ejemplo": "El campo del número de pedido llegó vacío."
+  },
+  {
+    "id": "T07",
+    "tarea": "Redactar el borrador de la respuesta al cliente.",
+    "ejemplo": "Explicar en tres o cuatro oraciones qué regla aplica y qué sigue."
+  },
+  {
+    "id": "T08",
+    "tarea": "Confirmar con la transportadora si un pedido que el cliente reclama llegó o no.",
+    "ejemplo": "«El seguimiento dice entregado, pero en mi casa no llegó nada»."
+  },
+  {
+    "id": "T09",
+    "tarea": "Ver si una solicitud de un producto defectuoso sigue dentro de su plazo. Los días ya vienen calculados.",
+    "ejemplo": "Un producto defectuoso pedido 48 días después de la entrega."
+  },
+  {
+    "id": "T10",
+    "tarea": "Darse cuenta de que el cliente pagó dos veces el mismo pedido.",
+    "ejemplo": "«Me llegaron dos iguales y en el extracto salen dos cobros»."
+  }
+]

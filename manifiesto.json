@@ -1,0 +1,95 @@
+{
+  "version": "1.1.0",
+  "protegidos": {
+    ".devcontainer/devcontainer.json": "00cd978f4959ac75281015602f3633cc18c6ee7b",
+    ".gitattributes": "6313b56c57848efce05faa7aa7e901ccfc2886ea",
+    ".github/pull_request_template.md": "c82072c165979d684595ee7b435c2cad8380a589",
+    ".github/workflows/descripcion-del-pr.yml": "dd83a14b2aaddc1333f2fdfaa7f121e950aae7cd",
+    ".github/workflows/pruebas.yml": "05f72b311da0c9f34dbe2c0820ecc8ce2cb528ca",
+    ".gitignore": "0e4c27595d613772b3a29b9f8c446dbb16e70e59",
+    "LICENSE": "a5ca58dc2c156f774c2cf643851b04265c304be0",
+    "README.md": "8c3479cecfea073c240e976262fc66d99fa27926",
+    "comun/revision.py": "d7dff4d7bb261f2cc64ec6d7cf14635b8ec399f6",
+    "ejercicios/e01-tu-primer-pr/GUIA.md": "693d31a4c4ab6e73601ee1f5e8dd801d0294ab95",
+    "ejercicios/e01-tu-primer-pr/pruebas/conftest.py": "d225a70c820ccfbcaf9e627127e9775c1cfaa865",
+    "ejercicios/e01-tu-primer-pr/pruebas/test_e01_refund_window.py": "7d771d43038674aa6d9ae9f68e7491bdf294ce65",
+    "ejercicios/e02-casos-de-referencia/GUIA.md": "c0514d7c15c8d42d27176566dd937e31e424f3e4",
+    "ejercicios/e02-casos-de-referencia/datos/salidas-grabadas.jsonl": "7c29b74bc57095480391f96a27d9cf827cc741d0",
+    "ejercicios/e02-casos-de-referencia/pruebas/conftest.py": "06da28acdb183c91ead861b2e12d8b5ccea78a26",
+    "ejercicios/e02-casos-de-referencia/pruebas/test_e02_1_cases.py": "d416ebe773d2c9be1a38b98fdb4916845fe5f297",
+    "ejercicios/e02-casos-de-referencia/pruebas/test_e02_2_scoring.py": "eea0fc4846bab908109ae1aebfd41c98615a71fb",
+    "ejercicios/e02-casos-de-referencia/pruebas/test_e02_3_own_tests.py": "e7566c0dc550ba3c7046c25dd26b96606c3b7b07",
+    "ejercicios/e02-casos-de-referencia/pruebas/test_e02_4_results_table.py": "58fb553a15e9642fcb49f5404856798b7471524c",
+    "ejercicios/e02-casos-de-referencia/pruebas/test_e02_5_results_md.py": "2d14196b8454069ff190242f418532aa01442588",
+    "ejercicios/e03-instrucciones-y-salida/GUIA.md": "3cb611b9dacc912b4ce676e2864c156c9e432114",
+    "ejercicios/e03-instrucciones-y-salida/datos/salidas-del-modelo.jsonl": "6c7d6291062c009c646a372fd61c15abfb2b1bcb",
+    "ejercicios/e03-instrucciones-y-salida/pruebas/conftest.py": "09248ba9215c3973d09dfabf0e703c2a7d565e7b",
+    "ejercicios/e03-instrucciones-y-salida/pruebas/test_e03_1_output_model.py": "32c639dcf5ec2921d764fe07ef1fe44695e71490",
+    "ejercicios/e03-instrucciones-y-salida/pruebas/test_e03_2_reader.py": "3bd12b366565fec771588b929cfd2e054d9f0e0e",
+    "ejercicios/e03-instrucciones-y-salida/pruebas/test_e03_3_instructions.py": "409428919f2688b5d8ac51622baa52aad0b6543c",
+    "ejercicios/e06-proceso-y-linea-base/GUIA.md": "972bd6a509a54f5786716b728f88ce24c16313bf",
+    "ejercicios/e06-proceso-y-linea-base/datos/registro-de-tiempos.csv": "fa860486e7a3bcaab77bd497ea6415ca785a9929",
+    "ejercicios/e06-proceso-y-linea-base/pruebas/conftest.py": "26c2b0369809d510ce120371a91d98c3f74847c4",
+    "ejercicios/e06-proceso-y-linea-base/pruebas/test_e06_process_document.py": "334b6dfa5ebc415df66c0bccd8deb41b0864ed4e",
+    "ejercicios/e07-regla-modelo-o-persona/GUIA.md": "1a1eeb76076d8513947a86cfd9679a93f49eb08e",
+    "ejercicios/e07-regla-modelo-o-persona/datos/tareas.json": "81ae7ff681c835b220b343b60063428a6f623930",
+    "ejercicios/e07-regla-modelo-o-persona/datos/ticket.txt": "e3ded6590782c4a377a16c18ff00395053dde6fd",
+    "ejercicios/e07-regla-modelo-o-persona/pruebas/conftest.py": "4bc80e68be41e31c0e6c38530af53f6efb3e2c1a",
+    "ejercicios/e07-regla-modelo-o-persona/pruebas/test_e07_1_split.py": "9acf73277c69fd8305d2f8c120baf672bbc2702b",
+    "ejercicios/e07-regla-modelo-o-persona/pruebas/test_e07_2_rules.py": "8bd39e98357341332be64763668f3c4d820edcc2",
+    "ejercicios/e07-regla-modelo-o-persona/pruebas/test_e07_3_context.py": "d35c61127bddab96694ea7921a06a3eb8a2d7062",
+    "ejercicios/e08-caso-de-uso/GUIA.md": "94b58ecb2f2ca79a74c07b07b2e19d9478f61246",
+    "ejercicios/e08-caso-de-uso/datos/ideas.md": "47f950cf95ec8785bfbf0dc827e9d7ac6f6c470d",
+    "ejercicios/e08-caso-de-uso/pruebas/conftest.py": "fc22ea8c878c4dc78fe7a3e35dfc9452291127ba",
+    "ejercicios/e08-caso-de-uso/pruebas/test_e08_use_case_document.py": "9c7d314ac8bd027b698685332978ac7ab3b8a9a3",
+    "expediente/README.md": "848904213834a54c2595c3b030cba6f4d8efece8",
+    "expediente/politica-de-reembolsos.md": "db985f90748d8a1a8d5cee382a965a36bb4c73f3",
+    "expediente/solicitudes.jsonl": "834f59689e45d2455c654391aacfbcbe8e1aa852",
+    "pytest.ini": "d17ed1b89d912cb85d8f8ee0e2fa2be3adab36e5",
+    "requirements.txt": "46497156988229e01f4f4421e0cf6e0de1347928",
+    "scripts/buscar_llaves.py": "38d4cb4f96c23d83c8c09650682eb0877336dba4",
+    "scripts/detectar_cambios.py": "62cc61ceb1dff34dd43129c29d9b54cf0a03a2dd",
+    "scripts/generar_manifiesto.py": "3fc962c352eea610dfd1255d67427b1140539059",
+    "scripts/verificar_plantilla.py": "1fbbfec9b46df873eb8ee557e53889448c5351de"
+  },
+  "editables": [
+    "ejercicios/e01-tu-primer-pr/trabajo/",
+    "ejercicios/e02-casos-de-referencia/trabajo/",
+    "ejercicios/e03-instrucciones-y-salida/trabajo/",
+    "ejercicios/e06-proceso-y-linea-base/trabajo/",
+    "ejercicios/e07-regla-modelo-o-persona/trabajo/",
+    "ejercicios/e08-caso-de-uso/trabajo/"
+  ],
+  "ejercicios": {
+    "e01": {
+      "carpeta": "ejercicios/e01-tu-primer-pr/",
+      "carpeta_trabajo": "ejercicios/e01-tu-primer-pr/trabajo/",
+      "trabajo_ci": "E01 · Tu primer PR"
+    },
+    "e02": {
+      "carpeta": "ejercicios/e02-casos-de-referencia/",
+      "carpeta_trabajo": "ejercicios/e02-casos-de-referencia/trabajo/",
+      "trabajo_ci": "E02 · Casos de referencia"
+    },
+    "e03": {
+      "carpeta": "ejercicios/e03-instrucciones-y-salida/",
+      "carpeta_trabajo": "ejercicios/e03-instrucciones-y-salida/trabajo/",
+      "trabajo_ci": "E03 · Instrucciones y salida"
+    },
+    "e06": {
+      "carpeta": "ejercicios/e06-proceso-y-linea-base/",
+      "carpeta_trabajo": "ejercicios/e06-proceso-y-linea-base/trabajo/",
+      "trabajo_ci": "E06 · Proceso y línea base"
+    },
+    "e07": {
+      "carpeta": "ejercicios/e07-regla-modelo-o-persona/",
+      "carpeta_trabajo": "ejercicios/e07-regla-modelo-o-persona/trabajo/",
+      "trabajo_ci": "E07 · Regla, modelo o persona"
+    },
+    "e08": {
+      "carpeta": "ejercicios/e08-caso-de-uso/",
+      "carpeta_trabajo": "ejercicios/e08-caso-de-uso/trabajo/",
+      "trabajo_ci": "E08 · Caso de uso"
+    }
+  }
+}
